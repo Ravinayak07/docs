@@ -1,0 +1,14 @@
+# TREE:
+- hierarchical data structure 
+- has parent–child relationship.
+- It consists of nodes.
+- Parent Node: A node that is an immediate predecessor of another node
+- Child Node: A node that is an immediate successor of another node
+- Root Node: The topmost node. It doesnot have parent. 
+- Leaf Node: Nodes that do not have any children
+- Ancestor:
+- Descendant: 
+- Sibling: Nodes that share the same parent
+- Level of a Node: The number of edges in the path from the root to that node.The root node is at level 0.
+- Internal Node: A node with at least one child.
+- Subtree: A node and all its descendants form a subtree.
