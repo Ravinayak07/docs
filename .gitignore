@@ -4,5 +4,9 @@
 # Node dependencies (reinstall with `npm install`)
 node_modules/
 
+# Docs site build output and cache
+.vitepress/dist
+.vitepress/cache
+
 # Compiled Go binaries
 Go/demo
